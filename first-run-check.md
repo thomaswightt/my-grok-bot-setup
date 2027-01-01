@@ -1,6 +1,6 @@
 # First run check
 
-Before the schedule goes on, run the job once by hand with a safe example. A test run does real work, so keep anything that sends or posts behind your yes.
+Before it runs by itself, run the job once by hand with a safe example. A test run does real work, so keep anything that sends or posts behind your yes.
 
 Ask the Bot:
 
@@ -12,8 +12,8 @@ Then check:
 
 - [ ] It read the Context and Rules pages first.
 - [ ] It picked the right row, and only that row.
-- [ ] The result matches the format in the hand back note.
+- [ ] The result matches the hand back note, it's short, and it has a Problems line.
 - [ ] It stopped and asked where it should have.
 - [ ] If something was missing, it said so instead of guessing.
 
-All ticked? Ask for the schedule. Use Test on the routine, then check the first real run.
+All ticked? Set what starts it with `schedule-sheet.md`. Use Test on the routine, then check the first real run.
